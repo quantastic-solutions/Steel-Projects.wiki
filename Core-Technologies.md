@@ -9,6 +9,9 @@ Acoustic monitoring of Electric Arc Furnaces relies on several complementary tec
 3. [[Thermal-Acoustic Correlation]] - Connecting sound properties to temperature
 4. [[Element-Specific Resonance Patterns]] - Recognizing elements by their acoustic signatures
 5. [[Phase Transition Detection]] - Identifying material state changes through sound
+6. [[Acoustic Thermometry]] - Measuring temperature through sound properties
+7. [[Acoustic Sensors and Waveguides]] - Hardware for capturing acoustic data
+8. [[Signal Processing and Modeling]] - Extracting meaningful information from acoustic signals
 
 ## Technology Integration
 
@@ -26,3 +29,6 @@ The combination of these technologies enables unprecedented insight into furnace
 
 * [[Technology Overview]]
 * [[Research Keywords]]
+* [[Research Resources]]
+* [[Patent Landscape]]
+* [[Implementation Guide]]
