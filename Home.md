@@ -1,3 +1,5 @@
+# Acoustic Monitoring Technology for Electric Arc Furnaces
+
 Welcome to the documentation wiki for our acoustic monitoring technology research. This wiki contains information on using sound analysis to monitor and optimize electric arc furnace operations.
 
 ## Overview
