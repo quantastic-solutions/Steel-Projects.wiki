@@ -26,7 +26,7 @@ This page surveys key patents covering acoustic sensing in steel furnaces and re
 
 ## Acoustic Sensor Patents
 
-* **University of Salford's WO2016046569A1**:
+* **University of Salford's [WO2016046569A1](https://patentimages.storage.googleapis.com/85/af/78/1dda0f699838ba/WO2016046569A1.pdf)**:
   * Covers acoustic thermometry using waveguide sensors and time-delay techniques
 
 * **Various Acoustic Emission (AE) Probe Patents**:
