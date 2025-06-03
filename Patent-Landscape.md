@@ -15,7 +15,7 @@ This page surveys key patents covering acoustic sensing in steel furnaces and re
 
 ## Slag Monitoring Patents
 
-* **EP1918703A1 (Crudgington, 2008)**:
+* **[EP1918703A1](https://patentimages.storage.googleapis.com/c1/e2/ba/1d22a2ff20ea3a/EP1918703A1.pdf) (Crudgington, 2008)**:
   * Controls slag height in an oxygen furnace using a microphone-based "audiometer system"
   * Describes an acoustic probe with a tapered waveguide and dust filter
   * Notes that sound level "measured through the slag can be utilized as a control of the slag height and/or composition"
