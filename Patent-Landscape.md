@@ -21,7 +21,7 @@ This page surveys key patents covering acoustic sensing in steel furnaces and re
   * Notes that sound level "measured through the slag can be utilized as a control of the slag height and/or composition"
   * Includes designs (FIG.1) of a probe with an elongated channel and microphone mount
 
-* **EP-A-0 637 634 (cited by Crudgington)**:
+* **[EP-A-0 637 634](https://sci-hub.arizonastockbroker.com/10.1007/s11663-009-9287-2) (cited by Crudgington)**:
   * Discloses using off-gas sound emissions to detect slag foam in an EAF
 
 ## Acoustic Sensor Patents
