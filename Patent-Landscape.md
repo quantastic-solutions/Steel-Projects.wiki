@@ -4,7 +4,7 @@ This page surveys key patents covering acoustic sensing in steel furnaces and re
 
 ## Acoustic Thermometry Patents
 
-* **Mark Friedman's Accusteel Patents (e.g., EP1086361A1)**: 
+* **Mark Friedman's Accusteel Patents (e.g., [EP1086361A1](https://patents.google.com/patent/EP1086361A1/en))**: 
   * Describe a non-contact acoustic pyrometer for metal furnaces
   * Establish empirical formulas linking furnace temperature T, sound frequency (centroid f_c), and process parameters
   * Use sound "jets" from injected gas or arc/melt interactions to infer bath temperature continuously
