@@ -6,9 +6,9 @@ This page compiles key academic and industry research on acoustic monitoring in 
 
 ### Slag Foaming Studies
 
-* **Vidacak and Arvanitidis**: Placed condenser microphones over industrial EAFs and discovered that sound intensity decreases as slag foam increases
-* **Matschullat et al.**: Used wall-mounted accelerometers on an EAF to control foam with carbon injection, noting acoustic changes below ~1.3 kHz correlate with foam behavior
-* **Raichel et al.**: Observed that foamy slag dampens overall sound level (from ~95 to 90 dB)
+* **[Vidacak and Arvanitidis](https://imis.aist.org/AISTPapers/Abstracts_Only_PDF/PR-377-115.pdf#:~:text=the%20slag%20viscosity%20%287%29,BOF%20process%20during%20the%20trial)**: Placed condenser microphones over industrial EAFs and discovered that sound intensity decreases as slag foam increases
+* **[Matschullat et al.](https://www.imim.pl/files/archiwum/Vol2_2008/artykuly/Matschullat.pdf)**: Used wall-mounted accelerometers on an EAF to control foam with carbon injection, noting acoustic changes below ~1.3 kHz correlate with foam behavior
+* **[Raichel et al.](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BSW3-0044-0011)**: Observed that foamy slag dampens overall sound level (from ~95 to 90 dB)
 
 ### Arc Monitoring Research
 
