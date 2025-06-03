@@ -35,7 +35,7 @@ This page surveys key patents covering acoustic sensing in steel furnaces and re
 
 ## Patent Themes
 
-The IP landscape confirms several established approaches:
+The IP landscape confirms [several established approaches](https://vtechworks.lib.vt.edu/server/api/core/bitstreams/f415e48e-95d9-47c3-86a5-8702d04a8d0a/content#:~:text=AFBGs%20are%20fabricated%20in%20both,related%20causes%2C%20the):
 1. Using robust microphones (often piezo or condenser) in steelmaking
 2. Employing protective enclosures and waveguides to protect sensors
 3. Applying digital signal processing techniques to acoustic data
